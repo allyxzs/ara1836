@@ -1,0 +1,69 @@
+{
+ "traveler": "Solo traveler (fictional)",
+ "reference": "2026-12-18T18:00",
+ "hours_since_last": 9,
+ "checkins": [
+  {
+   "place": "Arrival hostel",
+   "planned": "2026-12-15T20:00",
+   "done": true,
+   "contact": "Marta"
+  },
+  {
+   "place": "Old town walk",
+   "planned": "2026-12-16T18:00",
+   "done": true,
+   "contact": "Marta"
+  },
+  {
+   "place": "Night train",
+   "planned": "2026-12-17T08:00",
+   "done": true,
+   "contact": "Leo"
+  },
+  {
+   "place": "Mountain village",
+   "planned": "2026-12-18T09:00",
+   "done": true,
+   "contact": "Marta"
+  },
+  {
+   "place": "Lake ferry",
+   "planned": "2026-12-18T12:00",
+   "done": false,
+   "contact": "Leo"
+  },
+  {
+   "place": "Next city arrival",
+   "planned": "2026-12-19T20:00",
+   "done": false,
+   "contact": "Marta"
+  }
+ ],
+ "contacts": [
+  "Marta (sister)",
+  "Leo (friend)"
+ ],
+ "documents": [
+  {
+   "name": "Passport",
+   "backed_up": true
+  },
+  {
+   "name": "Insurance",
+   "backed_up": true
+  },
+  {
+   "name": "Cards",
+   "backed_up": true
+  },
+  {
+   "name": "Bookings",
+   "backed_up": true
+  },
+  {
+   "name": "Driver license",
+   "backed_up": false
+  }
+ ]
+}
