@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="system-ui,sans-serif">
+<rect width="760" height="420" rx="24" fill="#070b14"/>
+<text x="36" y="52" fill="#f8fafc" font-size="24" font-weight="700">ARA 1836 — safety readiness</text>
+<text x="36" y="96" fill="#cbd5e1" font-size="16">Score</text>
+<rect x="36" y="106" width="560" height="26" rx="13" fill="#ffffff" opacity="0.12"/>
+<rect x="36" y="106" width="408.8" height="26" rx="13" fill="#f87171"/>
+<text x="612" y="126" fill="#f8fafc" font-size="18" font-weight="700">73</text>
+<text x="36" y="172" fill="#cbd5e1" font-size="16">Check-ins done %</text>
+<rect x="36" y="182" width="560" height="26" rx="13" fill="#ffffff" opacity="0.12"/>
+<rect x="36" y="182" width="373.3" height="26" rx="13" fill="#f87171"/>
+<text x="612" y="202" fill="#f8fafc" font-size="18" font-weight="700">67</text>
+<text x="36" y="248" fill="#cbd5e1" font-size="16">Document backup %</text>
+<rect x="36" y="258" width="560" height="26" rx="13" fill="#ffffff" opacity="0.12"/>
+<rect x="36" y="258" width="448.0" height="26" rx="13" fill="#f87171"/>
+<text x="612" y="278" fill="#f8fafc" font-size="18" font-weight="700">80</text>
+<text x="36" y="324" fill="#cbd5e1" font-size="16">Contacts (of 2) %</text>
+<rect x="36" y="334" width="560" height="26" rx="13" fill="#ffffff" opacity="0.12"/>
+<rect x="36" y="334" width="560.0" height="26" rx="13" fill="#f87171"/>
+<text x="612" y="354" fill="#f8fafc" font-size="18" font-weight="700">100</text>
+</svg>
